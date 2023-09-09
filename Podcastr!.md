@@ -37,7 +37,7 @@ _Aqui um pouco da evolução:_
 
 
 
-< < < < < < < < < < < < < < < < < < < < < < < ![thats all folks](https://github.com/de-freitas/nlw05_podcastr/assets/85907836/a983d6cb-e50f-4eee-9f05-3123ecc2a468) > > > > > > > > > > > > > > > > > > > > > > >
+____________________________________________ ![thats all folks](https://github.com/de-freitas/nlw05_podcastr/assets/85907836/a983d6cb-e50f-4eee-9f05-3123ecc2a468) ____________________________________________
 
 
 
@@ -48,6 +48,7 @@ _**meus mais sinceros agradecimentos a toda equipe da Rocketseat.**_
 _Além de cursos e assinaturas, eles possuem muito material de qualidade e totalmente gratuito >> https://biblioteca.rocketseat.com.br/_
 
 
+**Rocketseat**
 [Plataforma](https://www.rocketseat.com.br/)
 [Youtube](https://www.youtube.com/@rocketseat/videos)
 [Github](https://github.com/rocketseat)
