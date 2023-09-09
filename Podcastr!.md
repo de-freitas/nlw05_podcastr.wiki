@@ -33,7 +33,7 @@ _Aqui um pouco da evolução:_
 ![7 2 - episodio individual - ok](https://github.com/de-freitas/nlw05_podcastr/assets/85907836/09bc046a-d741-4d01-9dce-b363cfdec4a9)
 
 
-***
+*** 
 
 
 
