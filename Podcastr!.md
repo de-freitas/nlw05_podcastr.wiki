@@ -37,7 +37,7 @@ _Aqui um pouco da evolução:_
 
 
 
-______________________ ![thats all folks](https://github.com/de-freitas/nlw05_podcastr/assets/85907836/a983d6cb-e50f-4eee-9f05-3123ecc2a468) ______________________
+___________________________ ![thats all folks](https://github.com/de-freitas/nlw05_podcastr/assets/85907836/a983d6cb-e50f-4eee-9f05-3123ecc2a468) ___________________________
 
 
 
